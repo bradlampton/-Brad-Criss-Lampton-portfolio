@@ -8,8 +8,8 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/bradcrisslampton/",
   github: "https://github.com/bradlampton/",
   email: "", // public address, used if the contact form is not configured
-  resume: "/Brad_Criss_Lampton.pdf", // put resume.pdf in /public, then set "/resume.pdf"
-  coverletter: "/Brad_Lampton.pdf", // put resume.pdf in /public, then set "/resume.pdf"
+  resume: "/resume.pdf", // put resume.pdf in /public, then set "/resume.pdf"
+  coverletter: "/coverletter.pdf", // put resume.pdf in /public, then set "/resume.pdf"
   photo: "/Myphoto.jpg", // put photo.jpg in /public, then set "/photo.jpg"
 };
 
