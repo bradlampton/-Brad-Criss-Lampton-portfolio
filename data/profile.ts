@@ -9,6 +9,7 @@ export const profile = {
   github: "https://github.com/bradlampton/",
   email: "", // public address, used if the contact form is not configured
   resume: "/Brad_Criss_Lampton.pdf", // put resume.pdf in /public, then set "/resume.pdf"
+  coverletter: "/Brad_Lampton.pdf", // put resume.pdf in /public, then set "/resume.pdf"
   photo: "/Myphoto.jpg", // put photo.jpg in /public, then set "/photo.jpg"
 };
 
