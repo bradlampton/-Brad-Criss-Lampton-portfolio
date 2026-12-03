@@ -1,0 +1,47 @@
+// Edit this file to change what the site says.
+export const profile = {
+  name: "Brad Lampton",
+  title: "Systems Analyst • Programmer • Data & Cloud Professional",
+  tagline: "Building software, automation, reporting, and cloud solutions that help organizations make better decisions.",
+  about: "I specialize in systems analysis, software development, SQL reporting, cloud technologies, automation, and data-driven decision making. My focus is simplifying complex processes and delivering solutions that create measurable business value.",
+  // Buttons stay hidden while these are empty.
+  linkedin: "",
+  github: "",
+  email: "", // public address, used if the contact form is not configured
+  resume: "", // put resume.pdf in /public, then set "/resume.pdf"
+  photo: "", // put photo.jpg in /public, then set "/photo.jpg"
+};
+
+export const skills = [
+  { name: "SQL", group: "Data" },
+  { name: "Power BI", group: "Data" },
+  { name: "ETL", group: "Data" },
+  { name: "Data Analytics", group: "Data" },
+  { name: "AWS", group: "Cloud" },
+  { name: "Python", group: "Development" },
+  { name: "System Integrations", group: "Development" },
+  { name: "Automation", group: "Development" },
+];
+
+export const projects = [
+  {
+    title: "Data Reporting Automation",
+    description: "Automated district reporting workflows by integrating data from multiple systems, reducing manual effort and improving reporting accuracy.",
+    tags: ["Data", "Development"],
+  },
+  {
+    title: "AWS Analytics Project",
+    description: "Built cloud-based reporting and analytics solutions using AWS technologies.",
+    tags: ["Cloud", "Data"],
+  },
+  {
+    title: "Educational Technology Integrations",
+    description: "Supported and enhanced enterprise systems serving students, staff, and families.",
+    tags: ["Development"],
+  },
+];
+
+export const timeline = [
+  { role: "Systems Analyst / Programmer", company: "Tyler ISD", period: "Current Role" },
+  { role: "Technology & Data Solutions", company: "K-12 Education", period: "Prior Experience" },
+];
