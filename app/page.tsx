@@ -10,6 +10,7 @@ export default function Page() {
   const initials = profile.name.split(" ").map((w) => w[0]).join("");
   const links = [
     { href: profile.resume, label: "Resume", Icon: Download },
+    { href: profile.coverLetter, label: "Cover Letter", Icon: Download },
     { href: profile.linkedin, label: "LinkedIn", Icon: Linkedin },
     { href: profile.github, label: "GitHub", Icon: Github },
   ].filter((l) => l.href);
